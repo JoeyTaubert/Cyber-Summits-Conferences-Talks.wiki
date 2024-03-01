@@ -90,3 +90,85 @@ Video Downloading tools - Storesdown, fdown.net, Greenshot. Can grab a story wit
 
 Export social media comments with Export Comments
 
+
+# From the Public Archive to the Wayback Machine
+By: Stephen Silver
+
+Archive sites exist. They are useful, however, a lot of stuff has not been digitized. Get off your butt and go to a physical archive.
+* ArchiveGrid
+* Archives Hub (UK)
+* WorldCat
+* National Archives
+* Library of Congress
+
+Also lots of databases/University Public Libraries. A lot of times, you can show up at a university library as an independent researcher and ask for your options. However, public libraries can be very useful. 
+
+Useful databases:
+* EBSCO
+* ProQuest
+* Gale
+* NewsBank
+* JSTOR
+* Hathi Trust
+* Sci-Hub
+* Google Scholar
+* Google Newspapers
+* Newspapers.com
+* Ancestry/other gemological resources
+
+Saving and Archiving:
+* Wget + ExifTool
+* HTTrack
+* SingleFile Extension
+* Forensic OSINT tool
+* Hunchly
+* Wayback Machine Downloader + DocFeather
+
+Managing and Sorting:
+* Free OCR Tools: Google and SimpleOCR
+* Paid: ABBYY Finereader and Adobe
+* Tropy
+* Zotero
+
+Copyright Takedown Requests:
+* Lumen Database 
+* Google Transparency Report
+
+# Stunt OSINT: AI and Content Networking Display
+By: Michael James
+
+Positives of using ChatGPT for OSINT:
+* Vast knowledge set
+* Efficiency in Data Processing
+* Pattern Recognition
+* Languages Processing Capabilities
+* Automated Question ANswering
+
+NEgatives of using ChatGPT:
+* Data currency limitations
+* Lack of Access to Restricted sources
+* Potential for inaccuracies
+* Limited Visual Data Analysis
+* Slow to learn for specific tasks
+* Ethical and Privacy concerns
+
+Prework matters: 
+* What is the goal of the research?
+* Which OSINT tools and AI technologies are most appropriate?
+* What measures will I take to protect the opsec of my research?
+* How will I safeguard sensitive info from exposure?
+* How will I manage and store the data collected to ensure privacy?
+
+Using ChatGPT to help develop Python scripts, and to help understand a Python script.
+
+ChatGPT is also super helpful for generating Regex expressions.
+
+Running open source LLMs reduces the cost, and we don't need to hit OpenAI with all of our requests.
+* LM Studio
+
+AutoGen is a product by Microsoft that is CLI-driven. It basically creates a group chat of AI agents, where each agent has a discrete task. 
+* This plays on the idea that ChatGPT is extremely good at linear tasks
+
+AutoGen Studio is a GUI for AutoGen. Allows you to build specific pipelines/agents/skills to solve a task. Can run locally. 
+
+ShellGPT can take advantage of the ChatGPT API key you have to create bash commands/scripts. It can even run the code for you.
