@@ -40,6 +40,17 @@ Know their
 * What they like outside of ransomware
 * Opinions on relevant/associated criminals
 
+# Ransomware Life Cycle - Syed Zaidi
+![image](https://github.com/JoeyTaubert/Cyber-Summits-Conferences-Talks/assets/71150744/f9144517-b016-421b-adc4-01503bd5c9f0)
+
+# Atomic Ransomware Emulation - Gerard Johanson
+
+![image](https://github.com/JoeyTaubert/Cyber-Summits-Conferences-Talks/assets/71150744/66523c17-7b25-4651-8de0-d68ee687bd0f)
+
+* Technique - Focus on a single TTP
+    * Can we detect the technique
+    * Can we find indications from artifacts
+    * Drills
 
 
 <!-- 
