@@ -10,6 +10,18 @@ Log GraphAPI Activity Log
 Non-interactive sign ons provide more visibility on token refreshes
 
 ## 
+
+
+# Cloud Kleptos: Lessons Learned Responding to Scattered Spider
+Presenter: Abian Morina
+
+## Open Source Tools
+Drone Forensics
+
+![image](https://github.com/user-attachments/assets/6a121213-c7a2-4381-bca2-78d727c4f92f)
+
+
+
 <!--
 # Talk Name
 Presenter:
