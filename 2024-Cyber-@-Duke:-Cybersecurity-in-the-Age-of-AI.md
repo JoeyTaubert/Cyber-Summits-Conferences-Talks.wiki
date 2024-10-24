@@ -279,11 +279,29 @@ Adversaries are using AI to disrupt global elections. Used for misinformation ca
 
 
 ## CrowdStrike's AI-Enabled Defense
+* AI-Native Detection
+  * ML-driven malware classification from the sensor to the cloud
+  * Analyzes files and behavior in real time to stop threats faster
+* AI-Powered Vulnerability Management
+  * Prioritize vulnerabilities with ExPRT.AI to focus on the highest risk
+* Automated Investigation with Charlotte AI
+  * Write reports to reduce investigation fatigue
 
 ## Emerging Trends
+* AI improves recon capabilities
+* AI lowers the barrier for novice criminals
 
-## Call to Action
+* AI-Powered Malware to evade detection in real-time
+* Deepfakes will continue to get better
+* AI automates vuln discovery
+* AI-Enhanced ransomware for efficiency and personalized ransoms
 
+## Strategies to Stop the Breach
+* Invest in human expertise
+* Prioritize visibility and detection
+* Increase adversary cost, not yours
+* Automate at machine speed
+* Achieve full control
 
 <!---
 # Presentation Title
