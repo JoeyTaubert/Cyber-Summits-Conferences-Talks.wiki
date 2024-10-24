@@ -115,6 +115,123 @@ Vinay K. Bansal - CTO @ Cisco
 GAN - Generative model and discriminator that trains each other. Generator tries to fool the discriminator.
 
 
+# Cyber Risk Mitigation in the Insurance Industry
+Heather Osborne - Director @ NetDiligence
+Marc Bleicher - CTO @ Surefire Cyber
+Max Perkins - COO @ Spektrum Labs
+Jeffrey White - SVP @ RT ProExec
+
+## Practical AI Threats
+98% of ransomware claims come from small and medium businesses.
+
+At the time of underwriting cyber insurance, agreed upon controls should be implemented or else a high claim may not be paid out.
+
+Current
+* Phishing
+* Social Engineering (depfakes)
+* Extortion schemes
+* Impersonations
+
+Emerging
+* Malware Development
+* Target Identification
+* Scaled Attack Surface
+* Data Exfil and Analysis
+
+Future
+* Data Manipulation
+* Vulnerability Research
+* Zero-day Exploit Generation
+* Full Attack Chain Automation
+
+## Accessing Capital
+Investment in your own IT stack is critical, but what is the ROI??
+
+Better insurance = Better ROI
+
+There is a finite amount of captial in the insurance industry. There is only a certain amount allocated for cyber insurance, based on the number of buyers. Buyers will increase in the next 10 years.
+
+
+# Keynote Talk: Transformative Effects of AI on NATO
+Dr. Manfred Boudreaux-Dehmer - Inaugural CIO @ NATO
+
+## NATO
+75 years old, 32 member nations.
+
+Purpose is to guarantee freedom and security of its members through political and military means.
+
+Cyber is embedded in NATO's core domains:
+* Land
+* Air
+* Sea
+* Space
+* Cyber
+
+## The Evolving Threat Picture
+800% increase in cyber attacks from Russia immediately after invasion of the Ukraine. Massive disinformation campaigns as part of this.
+
+China is the largest global threat, holding 40 of the APT groups.
+
+North Korea is also a player. They try to bypass sanctions through cyber crime.
+
+Increased in threats tied to Iran and Hezbollah.
+
+## Dynamics in This Ecosystem
+Attacker investment and risk = low
+
+Defender investment and risk = high
+
+* Method 1: Inflict Damage on the Attacker
+  * Offensive cyber operations, options for nations
+  * Public attribution of attacks to an actor or nation - technically difficult and politically sensitive
+  * Sanctions
+
+* Method 2: Deny Benefits for Attacker (Also ties into preparing for an incident)
+  * Risk awareness
+    * Know your "crown jewels"
+  * Knowledge of your environment
+    * Automated Asset, Configuration, and Patching Management System
+  * Information Hyper-Triangulation
+    * "Put your SOC on steroids" through AI, needs to become more efficient every day. 
+    * Spot anomalies and identify attack vector 
+    * Uncover and learn from anomalous behavior
+  * Infrastructure Resilience
+    * Data tagging (level of confidentiality)
+    * Immutable backups
+    * Blockchain for tamper-evident logging of critical events
+      * If you cant trust your logs, who do you trust???
+    * Advanced encryption (quantum resistant)
+  * Zero Trust
+    * More of a mindset rather than a technology
+    * Micro-segmentation
+      * Build upon SDN and similar technology
+      * Authentication between micro-segments
+    * Strong authentication mechanisms (MFA, biometrics)
+
+## Infrastructure
+### Scalability
+* Adaptive security
+  * Cloud-native auto-scaling for DDoS mitigation
+  * Adjust and refine network layout to adapt to an incident (without human intervention)
+* Threat intelligence integration
+  * SOAR for scalable IR
+  * Threat intel for real-time data
+* Machine Learning
+  * Anomaly detection system based on unsupervised learning algorithms
+  * predictive analysis
+### Simplification
+* Security Simplification
+  * IaC
+  * Service mesh architecture
+  * Cloud security posture management
+* User-centric security
+  * Contextual access policies based on behavior analytics
+  * Privacy-enhancing technologies (PET)
+    * Differential privacy
+    * Homo-morphic encryption
+    * AI-generated synthetic data
+
+
 
 <!---
 # Presentation Title
