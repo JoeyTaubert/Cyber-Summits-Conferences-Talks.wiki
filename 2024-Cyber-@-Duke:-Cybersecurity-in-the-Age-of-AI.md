@@ -231,7 +231,7 @@ Defender investment and risk = high
     * Homo-morphic encryption
     * AI-generated synthetic data
 
-
+NATO uses AI primarily for network monitoring and some user monitoring.
 
 <!---
 # Presentation Title
