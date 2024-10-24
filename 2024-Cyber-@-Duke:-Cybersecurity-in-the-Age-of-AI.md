@@ -63,7 +63,7 @@ Billy M. Evans, Jr. - COO @ Kivu Consulting
 Matt - Lawyer/Partner @ Kistange
 
 ## Deepfakes
-Recorded 3 mins of video, AI processed for 5 minutes, provided a text prompt. Got an insanely good result. 
+Recorded 3 mins of video, AI processed for 5 minutes, provided a text prompt. Got an insanely good deepfake video.
 
 ## Offense
 Ransomware is a business model. There are teams handling the different stages of the attack. Some of these stages need less resources and less individuals.
@@ -232,6 +232,8 @@ Defender investment and risk = high
     * AI-generated synthetic data
 
 NATO uses AI primarily for network monitoring and some user monitoring.
+
+
 
 <!---
 # Presentation Title
