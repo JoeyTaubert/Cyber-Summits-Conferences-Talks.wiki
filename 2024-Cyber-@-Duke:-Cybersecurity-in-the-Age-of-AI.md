@@ -234,6 +234,56 @@ Defender investment and risk = high
 NATO uses AI primarily for network monitoring and some user monitoring.
 
 
+# AI and US Cyber Policy
+Stefani Jones - Senior Policy Advisor @ CISA
+Hans Nelson - Cyber Policy Advisor @ NATO
+David Hoffman - Senior Lecturing Fellow @ Duke
+
+Most of the talk had cool stuff but I did not take notes.
+
+Malware Information Sharing Platform (MISP) - NATO uses this and wants more people to use it.
+
+# The AI-Fueled Threat Landscape
+Tom Etheridge - Chief Global Services Officer @ CrowdStrike
+
+Investing in training in understanding the tools, TTPs, intel, etc, to be able to take advantage of AI for defenders
+
+## Threat Landscape
+AI is a double-edged sword. Defenders need to act as fast, if not faster, as the attackers.
+
+Breakout time - The time it takes from an initial entry for a threat actor to the time they move laterally.
+
+CrowdStrike's breakout time for this year is 62 minutes. 3 years ago it as about 150 minutes. Threat actors are getting better and faster. 
+* They weaponize your tools and accounts. They use valid accounts and tools
+* Fastest breakouttime: 2min 7sec
+  * Nearly all security teams are not equipped to respond in less than 2 minutes
+
+Today's landscape is more complex and more dangerous than ever before.
+
+Four groups that are most prolific ATM:
+* Famous Chollima
+  * Uses AI to analyze insier behavior and identify potential weak links (stealing identities and get a job for weapons trafficking for the DPRK)
+    * Malicious actors are taking advantage of remote interview processes to get jobs at companies
+    * Right before the job starts they say they moved and ask them to ship the laptop (to a drop location)
+    * 150 companies CrowdStrike had to reach out to for this
+* Scattered Spider
+  * they dont follow typical playbooks, they change tactics (scattered)
+  * LLM-Generated Scripts
+    * To bypass MFA (remove EntraID MFA) and send phishing attacks
+* Punk Spider
+* Static Kitten 
+
+The speed between known zero day and exploitation has increased with the use of AI.
+
+Adversaries are using AI to disrupt global elections. Used for misinformation campaigns, social engineering, deepfakes. 
+
+
+## CrowdStrike's AI-Enabled Defense
+
+## Emerging Trends
+
+## Call to Action
+
 
 <!---
 # Presentation Title
