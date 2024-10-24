@@ -91,6 +91,30 @@ AI to train users on a more personal level.
 When investigating a company after an incident, they look at what your policies are, and how you implemented them.
 
 
+# AI Cybersecurity Enablement Techniques
+Brinnae Bent - Duke Grad & Professor
+Dr. Michael Roman - MAXISIQ Executive Director
+Michael Reiter - CompSci Professor
+Vinay K. Bansal - CTO @ Cisco
+
+## Using AI In the Org
+* Understanding how to leverage AI to make outputs better for employees
+* Using the AI that is built into tools we use
+* Finding out what workflows/frameworks can be automated safely and effectively with AI
+* Developing your own AI/LLM for internal use
+  * Need to worry about data leakage from prompt injection, jail breaking, etc
+  * Providence of the data used to train these models, avoiding poisoning
+* Does your model have privileged access to the data it is being trained on. 
+* The same way we taught developers how to write safe web apps, we need to teach developers how to write safe LLMs
+
+* AI will make attacks more sophisticated, so defense needs to also use AI to become more sophisticated
+* Agents controlled by AI could find vulnerabilities/misconfigurations for you
+* honeyword - fake credentials that, if ever used, would indicate a breach
+  * Use AI to generate these artifacts that are more convincing than human created artifacts
+
+GAN - Generative model and discriminator that trains each other. Generator tries to fool the discriminator.
+
+
 
 <!---
 # Presentation Title
