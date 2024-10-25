@@ -1,6 +1,6 @@
 # Global AI Threat Landscape
-Kate Naunheim - Senior Consultant Director @ Palo Alto Unit 42
-Ryan Linn - Exec Dir of Cyber Threat Management @ Wells Fargo
+* Kate Naunheim - Senior Consultant Director @ Palo Alto Unit 42
+* Ryan Linn - Exec Dir of Cyber Threat Management @ Wells Fargo
 
 ### Tools Used
 * MITRE ATT&CK
@@ -58,9 +58,9 @@ AI tooling to combat AI threats.
 
 
 # Ransomware Threats in the Age of AI
-Shane Stansbury - 
-Billy M. Evans, Jr. - COO @ Kivu Consulting
-Matt - Lawyer/Partner @ Kistange
+* Shane Stansbury - 
+* Billy M. Evans, Jr. - COO @ Kivu Consulting
+* Matt - Lawyer/Partner @ Kistange
 
 ## Deepfakes
 Recorded 3 mins of video, AI processed for 5 minutes, provided a text prompt. Got an insanely good deepfake video.
@@ -92,10 +92,10 @@ When investigating a company after an incident, they look at what your policies 
 
 
 # AI Cybersecurity Enablement Techniques
-Brinnae Bent - Duke Grad & Professor
-Dr. Michael Roman - MAXISIQ Executive Director
-Michael Reiter - CompSci Professor
-Vinay K. Bansal - CTO @ Cisco
+* Brinnae Bent - Duke Grad & Professor
+* Dr. Michael Roman - MAXISIQ Executive Director
+* Michael Reiter - CompSci Professor
+* Vinay K. Bansal - CTO @ Cisco
 
 ## Using AI In the Org
 * Understanding how to leverage AI to make outputs better for employees
@@ -116,10 +116,10 @@ GAN - Generative model and discriminator that trains each other. Generator tries
 
 
 # Cyber Risk Mitigation in the Insurance Industry
-Heather Osborne - Director @ NetDiligence
-Marc Bleicher - CTO @ Surefire Cyber
-Max Perkins - COO @ Spektrum Labs
-Jeffrey White - SVP @ RT ProExec
+* Heather Osborne - Director @ NetDiligence
+* Marc Bleicher - CTO @ Surefire Cyber
+* Max Perkins - COO @ Spektrum Labs
+* Jeffrey White - SVP @ RT ProExec
 
 ## Practical AI Threats
 98% of ransomware claims come from small and medium businesses.
@@ -153,7 +153,7 @@ There is a finite amount of captial in the insurance industry. There is only a c
 
 
 # Keynote Talk: Transformative Effects of AI on NATO
-Dr. Manfred Boudreaux-Dehmer - Inaugural CIO @ NATO
+* Dr. Manfred Boudreaux-Dehmer - Inaugural CIO @ NATO
 
 ## NATO
 75 years old, 32 member nations.
@@ -235,16 +235,16 @@ NATO uses AI primarily for network monitoring and some user monitoring.
 
 
 # AI and US Cyber Policy
-Stefani Jones - Senior Policy Advisor @ CISA
-Hans Nelson - Cyber Policy Advisor @ NATO
-David Hoffman - Senior Lecturing Fellow @ Duke
+* Stefani Jones - Senior Policy Advisor @ CISA
+* Hans Nelson - Cyber Policy Advisor @ NATO
+* David Hoffman - Senior Lecturing Fellow @ Duke
 
 Most of the talk had cool stuff but I did not take notes.
 
 Malware Information Sharing Platform (MISP) - NATO uses this and wants more people to use it.
 
 # The AI-Fueled Threat Landscape
-Tom Etheridge - Chief Global Services Officer @ CrowdStrike
+* Tom Etheridge - Chief Global Services Officer @ CrowdStrike
 
 Investing in training in understanding the tools, TTPs, intel, etc, to be able to take advantage of AI for defenders
 
@@ -304,7 +304,7 @@ Adversaries are using AI to disrupt global elections. Used for misinformation ca
 * Achieve full control
 
 # Keynote Talk: 
-Bryan Palma - CEO @ Trellix
+* Bryan Palma - CEO @ Trellix
 
 ### Tools Used
 * Tool - Description
@@ -352,9 +352,9 @@ The future is complicated:
 
 
 # AI Challenges in Industrial Cybersecurity
-Jonathan Tubb - Adjunt Professor @ Duke
-Dustin Pogue - Adjunct Professor @ Duke
-Pia Capra - Director of OT @ Booz Allen Hamilton
+* Jonathan Tubb - Adjunt Professor @ Duke
+* Dustin Pogue - Adjunct Professor @ Duke
+* Pia Capra - Director of OT @ Booz Allen Hamilton
 
 ## What is OT?
 Operational Tecnology are the systems affecting a physical process.
@@ -385,8 +385,8 @@ Training AI for OT use is hard because of the human element of physical OT maint
 LLMs could read a manual and become an expert to help troubleshoot.
 
 # AI Enablement of Third-Party Risk Management
-Sachin Bansal - President @ SecurityScorecard
-Ramana Chamarty - Chief Security Architect @ Fidelity
+* Sachin Bansal - President @ SecurityScorecard
+* Ramana Chamarty - Chief Security Architect @ Fidelity
 
 ## What is Third-Party Risk Management (TPRM)
 What organizations do when organizations are identifying, assessing, and mitigating the risk associated with vendors, customers, etc.
@@ -407,8 +407,8 @@ Real-time monitoring of vendor vulnerabilities/breaches.
 Attend, Assess, Act. 
 
 # AI and Cybersecurity Privacy
-Jane Horvath - Co-Chair for Privacy, Cybersecurity, and Data Innovation @ Gibson, Dunn & Crutcher
-Rupal Kharod - Leader @ Recorded Future
+* Jane Horvath - Co-Chair for Privacy, Cybersecurity, and Data Innovation @ Gibson, Dunn & Crutcher
+* Rupal Kharod - Leader @ Recorded Future
 
 RFC for banning open source AI?? Decided it was not a good idea.
 
@@ -416,21 +416,68 @@ In the absence of laws and regulations, we need governance processes and policie
 
 When developing AI models, look at the possible risks around harm that could be done. Is it making decisions that could impact someone's life.
 
-# Presentation Title
-Author
+# AI Through the Eyes of the CISO
+* Brian Reed - Senior Director of Cyber Strategy @ Proofpoint
+* Shanika Norville - CISO @ Marken
+* Jen Anthony - Vice President @ Think|Stack
+* Nick Tripp - Interim CISO @ Duke
 
-## Subtopic 1
-## Subtopic 2
+Lots of great reports & research available at proofpoint for viewing.
+
+Conversation typically start at "our product uses AI and that's why it is better." 
+
+## How AI is Impacting Our Cybersecurity Functions
+We dont want to use AI because its cool. We need to ask what problems we are trying to solve:
+* Internally - Efficiency where manpower is lacking
+  * Proof of concept to use a tool to allow higher level engineers to respond to a threat faster
+* External - Lots of data, and sometimes this is mostly sensitive. Can do predictive analysis on this data to identify any users/clients who may be on the cusp of a financial issue.
+
+Use AI for threat/anomaly detection. Be careful, some people go wrong because they do not continuously retrain the model. False negatives are just as much of a problem as false positives. 
+
+Does AI change the way we do SecOps? Yes, use it for threat detection and identifying vulnerabilities. But need to constantly retrain and program these models and CHECK the results. 
+
+Deepfakes need to be detectable some way, maybe AI can be used for this.
+
+>💡 Stay curious
+
+# Cyber Threats and Trends
+* Jessica Nye - Special Agent
+
+janye@fbi.gov
+
+FBI Priorities
+* Counter-terrorism
+* Counterintelligence
+* Cyber
+* Criminal
+
+Collaboration between hackers and violent criminals to break into people's houses and force them to transfer crypto.
+
+FBI Cyber Strategy - To impose risk and consequences on cyber adversaries 
+
+Top Cyber Threats for 2024:
+* BEC
+* SIM Swapping
+* Ransomware
+* 3rd Party Exposure (Supply Chain)
+* Virtual Currency Theft/Scams
+* Advanced Persistent Threats
+* AI
+* Poor Cyber Hygiene
+
+Go over to IC3 to report to law enforcement.
+
+Insider Threats - Limit access to sensitive information.
+
+AI Concerns:
+* Potential for Bias in Recognition or Predictive Analysis algorithms
+* Data Privacy
+  * Model manipulation?
+* Creating fake media
+* Using AI generated media for malicious purposes
+  * Consuming law enforcement's time
+* Enhancing malware and becoming more effective coders
+* Spearphishing sophisticiation
+  * Attachment nomenclature
 
 
-<!---
-# Presentation Title
-Author
-### Tools Used
-* Tool - Description
-## Subtopic 1
-## Subtopic 2
-
-✅
-❌
->💡 
