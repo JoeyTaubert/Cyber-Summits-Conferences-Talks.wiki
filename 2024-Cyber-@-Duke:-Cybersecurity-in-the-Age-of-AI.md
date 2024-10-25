@@ -351,12 +351,38 @@ The future is complicated:
 2. Machine-on-machine: Good guy machine vs. bad guy machine (when GenAI becomes smarter than humans)
 
 
-# Presentation Title
-Author
-### Tools Used
-* Tool - Description
-## Subtopic 1
-## Subtopic 2
+# AI Challenges in Industrial Cybersecurity
+Jonathan Tubb - Adjunt Professor @ Duke
+Dustin Pogue - Adjunct Professor @ Duke
+Pia Capra - Director of OT @ Booz Allen Hamilton
+
+## What is OT?
+Operational Tecnology are the systems affecting a physical process.
+* Cyber-to-Kinetic
+* Uptime is Paramount
+* Legacy & "Black Box" Equipment Pervasive
+* Insecurity By Design
+* Data Driven Connectivity
+* GxP/Regulatory Requirements
+
+Present in:
+* Oil & Gas Production/Distribution/Refining
+* Electric Power Generation/Transmissio/Distribution
+* Manufacturing/Logistics/Distribution Centers
+* Water/Wastewater/Natural Gas/Public Utilities
+* Commercial Facilities/Data Centers
+* Department of Defense/Weapons Platforms
+
+IT vs. OT Conflict - IT looks at systems, OT was originally designed to not be computers. OT is built to run a process.
+
+OT is very static, so anomaly detection is very good. However, you can't just take an OT device offline or just take action on it.
+
+Training AI for OT use is hard because of the human element of physical OT maintained.
+
+>💡 Pepsi Co. is using AI for quality control for Cheetos.
+>💡 Auto manufacturing can use AI vision to ensure the metal stamping was cut correctly
+
+LLMs could read a manual and become an expert to help troubleshoot.
 
 
 <!---
