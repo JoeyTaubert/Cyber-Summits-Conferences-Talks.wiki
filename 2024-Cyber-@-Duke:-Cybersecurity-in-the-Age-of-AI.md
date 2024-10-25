@@ -442,8 +442,8 @@ Deepfakes need to be detectable some way, maybe AI can be used for this.
 
 # Cyber Threats and Trends
 * Jessica Nye - Special Agent
-
-janye@fbi.gov
+  * janye@fbi.gov
+  * 919-466-1379
 
 FBI Priorities
 * Counter-terrorism
