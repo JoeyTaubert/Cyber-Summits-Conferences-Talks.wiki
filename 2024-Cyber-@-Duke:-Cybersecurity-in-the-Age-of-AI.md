@@ -406,6 +406,22 @@ Real-time monitoring of vendor vulnerabilities/breaches.
 
 Attend, Assess, Act. 
 
+# AI and Cybersecurity Privacy
+Jane Horvath - Co-Chair for Privacy, Cybersecurity, and Data Innovation @ Gibson, Dunn & Crutcher
+Rupal Kharod - Leader @ Recorded Future
+
+RFC for banning open source AI?? Decided it was not a good idea.
+
+In the absence of laws and regulations, we need governance processes and policies.
+
+When developing AI models, look at the possible risks around harm that could be done. Is it making decisions that could impact someone's life.
+
+# Presentation Title
+Author
+
+## Subtopic 1
+## Subtopic 2
+
 
 <!---
 # Presentation Title
