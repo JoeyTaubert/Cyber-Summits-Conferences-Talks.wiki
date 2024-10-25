@@ -303,6 +303,62 @@ Adversaries are using AI to disrupt global elections. Used for misinformation ca
 * Automate at machine speed
 * Achieve full control
 
+# Keynote Talk: 
+Bryan Palma - CEO @ Trellix
+
+### Tools Used
+* Tool - Description
+
+## Generative AI Primer
+GenAI is more than just ChatGPT.
+* Text
+* Video
+* Sound
+* Design
+* Flows
+* Conversational
+
+LLM Attack Vectors
+* Hallucinations
+* Sensitive Data Leakage
+* Data Poisoning
+* Phishing
+* Dark LLMs
+  * XXXGPT
+  * DarkBARD AI
+* Deeo Fakes
+
+Shadow Syndicates - The convergence between the hacktivists, criminal gangs, and nation states.
+
+Cyber Titans - Fusion between a titan of industry and a cyber specialist
+* With the rise of "shadow syndicates", we must work with
+
+## Mind of the CISO (Study)
+* 79% say the time and effort to keep up with regulator change is not sustainable
+* 49% report to the board at least on a weekly bases (15% daily)
+  * Concerning due to the fact that CISOs need to focus on defending the company
+* 49% do not see a future of CISO due to the ever-expanding responsibilities
+* 91% are excited about the prospect and opportunities that AI can provide
+
+Trellix Wise 
+1. No alert left behind
+2. Automate SOC investigation and response workflows
+3. Improve analyst efficiency by 5x
+4. Reduce MTTD and MTTR by 50%
+
+The future is complicated:
+1. Outer space effects every company, and we are not prepared to secure outer space
+2. Machine-on-machine: Good guy machine vs. bad guy machine (when GenAI becomes smarter than humans)
+
+
+# Presentation Title
+Author
+### Tools Used
+* Tool - Description
+## Subtopic 1
+## Subtopic 2
+
+
 <!---
 # Presentation Title
 Author
