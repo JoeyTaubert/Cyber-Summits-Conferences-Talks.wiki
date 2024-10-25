@@ -384,6 +384,23 @@ Training AI for OT use is hard because of the human element of physical OT maint
 
 LLMs could read a manual and become an expert to help troubleshoot.
 
+# AI Enablement of Third-Party Risk Management
+Sachin Bansal - President @ SecurityScorecard
+Ramana Chamarty - Chief Security Architect @ Fidelity
+
+## What is Third-Party Risk Management (TPRM)
+What organizations do when organizations are identifying, assessing, and mitigating the risk associated with vendors, customers, etc.
+>💡 Also related to supply chain
+
+The # of vendors skyrocketing, amount of questions we are asking vendors skyrocketing. Leads to information overload. AI can help turn this information into answers to influence decisions.
+
+Does your organization have AI tooling? How is it being used? (LLM fed all SRAs for vendors and can just query it)
+
+>💡 LinkedIn, by default, is collecting data on you for their GenAI model and you have to go to your settings to turn it off
+
+AI could help bring vendor analysis times down. But it needs to be able to interpret vendor responses, especially when there is BS involved.
+
+
 
 <!---
 # Presentation Title
