@@ -402,6 +402,10 @@ AI could help bring vendor analysis times down. But it needs to be able to inter
 
 Will vendors use AI to answer questions??
 
+Real-time monitoring of vendor vulnerabilities/breaches.
+
+Attend, Assess, Act. 
+
 
 <!---
 # Presentation Title
