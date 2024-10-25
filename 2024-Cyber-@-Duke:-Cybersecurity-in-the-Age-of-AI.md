@@ -398,8 +398,9 @@ Does your organization have AI tooling? How is it being used? (LLM fed all SRAs 
 
 >💡 LinkedIn, by default, is collecting data on you for their GenAI model and you have to go to your settings to turn it off
 
-AI could help bring vendor analysis times down. But it needs to be able to interpret vendor responses, especially when there is BS involved.
+AI could help bring vendor analysis times down. But it needs to be able to interpret vendor responses/attestations, especially when there is BS involved.
 
+Will vendors use AI to answer questions??
 
 
 <!---
