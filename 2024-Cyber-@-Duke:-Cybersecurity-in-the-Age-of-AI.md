@@ -7,7 +7,43 @@
 * MITRE ATLAS
 * Voice deepfake (missed the name)
 
-## Risks Arising From Use of AI
+## TL;DR
+> Provided by ChatGPT
+#### Key Risks from AI Adoption
+- **Shadow IT**: Growing use of generative AI without governance.
+- **Expanded Attack Surface**: AI and cloud increase exposure to attacks.
+- **Governance Gaps**: Essential to establish policies on AI usage and boundaries.
+- **Data Exposure**: Lack of visibility into data processed by LLMs.
+- **Increased Recon Capability**: AI enhances data gathering for attacks.
+- **Novel Attacks**: Phishing and system exploitation enhanced by AI.
+
+#### Key Threats from AI Usage
+- **Accelerated Attack Capability**: AI speeds up and scales attacks.
+- **New Vectors**: AI can discover vulnerabilities in common software libraries.
+- **Sophisticated Phishing**: Improved precision and realism in attacks (e.g., voice deepfakes).
+- **Precision Targeting**: AI allows simultaneous, highly targeted attacks.
+- **Vulnerable Code Generation**: AI may propagate insecure coding practices.
+- **Potential Exploits**: RCE possible through manipulation of Python pickling.
+
+#### Defending Against AI-Driven Attacks
+- **TTP Awareness**: Recognize that AI-driven attacks build on classic TTPs.
+- **Standard Tools Apply**: Many existing security tools and practices remain effective.
+- **ATT&CK Framework**: Use to map and mitigate AI-related techniques.
+- **Standard Security Practices**: Protect AI systems as any other critical components.
+
+#### CISO Actionable Checklist
+- **AI Acceptable Use Policy (AUP)**: Define acceptable AI usage.
+- **Discovery Exercise**: Scope out AI assets and usage.
+- **AI Allowlist**: Identify and enforce allowed AI tools.
+- **Browser Controls**: Manage browser extensions and third-party AI tools.
+- **Risk Register**: Track and manage identified AI risks.
+
+#### Key Opportunity
+- **AI for Defense**: Use AI tools to counter AI-driven threats.
+
+## Notes
+
+#### Risks Arising From Use of AI
 The time frame for adopting AI is much shorter than adoption of other technologies. It comes with risks and opportunities.
 
 * Shadow IT is exploding, employees are using gen AI without consistent guardrails.
@@ -19,7 +55,7 @@ The time frame for adopting AI is much shorter than adoption of other technologi
 * AI could be used to more rapidly perform recon/data analysis
 * AI Net New Attacks - Phishing campaigns leveraging AI to identify system weaknesses?
 
-## Threats Arising From Use of AI
+#### Threats Arising From Use of AI
 * AI can be used to accelerate and scale attacks
 * AI can find new attack vectors (e.g. finds an issue in a common library)
 * Voice deepfakes, phishing that doesn't have bad grammar
@@ -35,7 +71,7 @@ The time frame for adopting AI is much shorter than adoption of other technologi
 * LLMs are usually Python on the back stitched together with pickling
   * pickle has many available exploits to achieve RCE
 
-## Protecting Against AI-powered attacks
+#### Protecting Against AI-powered attacks
 * Most AI attacks are building on classic attacks, but this could change
 * Remember TTPs, as they will still apply
 * Tools as well, mostly the same as classic attacks
@@ -45,7 +81,7 @@ The time frame for adopting AI is much shorter than adoption of other technologi
 
 * Protecting AI is like protecting other components
 
-## CISO Checklist
+#### CISO Checklist
 1. Develop an AI AUP
 2. Perform a discover exercise to scope AI
 3. Identify an allowlist for specific AI tools AND ENFORCE IT
