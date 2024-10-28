@@ -101,6 +101,26 @@ AI tooling to combat AI threats.
 ## TL;DR
 > Provided by ChatGPT
 
+#### Offensive Use of AI
+- **Deepfake Ease**: Quick, high-quality deepfake creation is feasible with minimal input.
+- **Ransomware as a Service**: AI streamlines attack stages, allowing small teams to execute complex attacks.
+- **Small Business Targeting**: Smaller organizations are prime targets, with larger ones targeted for high-profile attacks.
+- **Enhanced Spearphishing**: AI generates highly believable emails, making traditional detection ineffective.
+- **Recon Capabilities**: AI performs in-depth company research, aiding adversaries in negotiation tactics.
+    - **Tip**: Regularly check what LLMs can access about your company.
+- **Sophisticated Phishing**: Multi-layered attacks, e.g., AI-assisted calls following fake MFA prompts.
+
+#### Defensive Challenges and Considerations
+- **Resource Gap**: Small businesses lack AI defense capabilities similar to large corporations.
+- **Incident Response (IR)**: AI in IR raises questions around control, precision, and oversight.
+- **AI Acceptable Use Policy (AUP)**: Critical for preventing accidental insider threats.
+- **User Training**: AI can support tailored cybersecurity training programs.
+
+#### Post-Incident Review
+- **Policy Documentation**: Ensure well-documented AI and security policies, demonstrating consistent implementation.
+
+
+
 ## Notes
 #### Deepfakes
 Recorded 3 mins of video, AI processed for 5 minutes, provided a text prompt. Got an insanely good deepfake video.
