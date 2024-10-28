@@ -451,7 +451,12 @@ LLMs could read a manual and become an expert to help troubleshoot.
 * Sachin Bansal - President @ SecurityScorecard
 * Ramana Chamarty - Chief Security Architect @ Fidelity
 
-## What is Third-Party Risk Management (TPRM)
+## TL;DR
+> Provided by ChatGPT
+
+## Notes
+
+#### What is Third-Party Risk Management (TPRM)
 What organizations do when organizations are identifying, assessing, and mitigating the risk associated with vendors, customers, etc.
 >💡 Also related to supply chain
 
@@ -473,6 +478,7 @@ Attend, Assess, Act.
 * Jane Horvath - Co-Chair for Privacy, Cybersecurity, and Data Innovation @ Gibson, Dunn & Crutcher
 * Rupal Kharod - Leader @ Recorded Future
 
+## Notes
 RFC for banning open source AI?? Decided it was not a good idea.
 
 In the absence of laws and regulations, we need governance processes and policies.
@@ -485,11 +491,15 @@ When developing AI models, look at the possible risks around harm that could be 
 * Jen Anthony - Vice President @ Think|Stack
 * Nick Tripp - Interim CISO @ Duke
 
+## TL;DR
+> Provided by ChatGPT
+
+## Notes
 Lots of great reports & research available at proofpoint for viewing.
 
 Conversation typically start at "our product uses AI and that's why it is better." 
 
-## How AI is Impacting Our Cybersecurity Functions
+#### How AI is Impacting Our Cybersecurity Functions
 We dont want to use AI because its cool. We need to ask what problems we are trying to solve:
 * Internally - Efficiency where manpower is lacking
   * Proof of concept to use a tool to allow higher level engineers to respond to a threat faster
@@ -507,6 +517,11 @@ Deepfakes need to be detectable some way, maybe AI can be used for this.
 * Jessica Nye - Special Agent
   * janye@fbi.gov
   * 919-466-1379
+
+## TL;DR
+> Provided by ChatGPT
+
+## Notes
 
 FBI Priorities
 * Counter-terrorism
