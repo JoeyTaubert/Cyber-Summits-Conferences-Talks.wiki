@@ -98,10 +98,14 @@ AI tooling to combat AI threats.
 * Billy M. Evans, Jr. - COO @ Kivu Consulting
 * Matt - Lawyer/Partner @ Kistange
 
-## Deepfakes
+## TL;DR
+> Provided by ChatGPT
+
+## Notes
+#### Deepfakes
 Recorded 3 mins of video, AI processed for 5 minutes, provided a text prompt. Got an insanely good deepfake video.
 
-## Offense
+#### Offense
 Ransomware is a business model. There are teams handling the different stages of the attack. Some of these stages need less resources and less individuals.
 
 Usually affects smaller businesses. The big ones in the news are the outliers, but are more targeted. AI will run large scans to find opportunities for initial access. 
@@ -115,7 +119,7 @@ AI calls for harassment purposes.
 
 Fake MFA prompt email/notif > soon after AI phone call to user about suspicious activity > leads to compromise
 
-## Defense
+#### Defense
 One huge issue is that small businesses do not have the resources to stand up AI defenses like larger companies would. If they are having trouble with MFA how do they implement an AI safeguard??? 
 
 There is a lot of thought that goes into IR. What effect would AI have if entrusted with IR responsibilities?
@@ -133,7 +137,12 @@ When investigating a company after an incident, they look at what your policies 
 * Michael Reiter - CompSci Professor
 * Vinay K. Bansal - CTO @ Cisco
 
-## Using AI In the Org
+## TL;DR
+> Provided by ChatGPT
+
+## Notes
+
+#### Using AI In the Org
 * Understanding how to leverage AI to make outputs better for employees
 * Using the AI that is built into tools we use
 * Finding out what workflows/frameworks can be automated safely and effectively with AI
@@ -157,30 +166,34 @@ GAN - Generative model and discriminator that trains each other. Generator tries
 * Max Perkins - COO @ Spektrum Labs
 * Jeffrey White - SVP @ RT ProExec
 
-## Practical AI Threats
+## TL;DR
+> Provided by ChatGPT
+
+## Notes
+#### Practical AI Threats
 98% of ransomware claims come from small and medium businesses.
 
 At the time of underwriting cyber insurance, agreed upon controls should be implemented or else a high claim may not be paid out.
 
-Current
+#### Current
 * Phishing
 * Social Engineering (depfakes)
 * Extortion schemes
 * Impersonations
 
-Emerging
+#### Emerging
 * Malware Development
 * Target Identification
 * Scaled Attack Surface
 * Data Exfil and Analysis
 
-Future
+#### Future
 * Data Manipulation
 * Vulnerability Research
 * Zero-day Exploit Generation
 * Full Attack Chain Automation
 
-## Accessing Capital
+#### Accessing Capital
 Investment in your own IT stack is critical, but what is the ROI??
 
 Better insurance = Better ROI
@@ -191,7 +204,12 @@ There is a finite amount of captial in the insurance industry. There is only a c
 # Keynote Talk: Transformative Effects of AI on NATO
 * Dr. Manfred Boudreaux-Dehmer - Inaugural CIO @ NATO
 
-## NATO
+## TL;DR
+> Provided by ChatGPT
+
+## Notes
+
+#### NATO
 75 years old, 32 member nations.
 
 Purpose is to guarantee freedom and security of its members through political and military means.
@@ -203,7 +221,7 @@ Cyber is embedded in NATO's core domains:
 * Space
 * Cyber
 
-## The Evolving Threat Picture
+#### The Evolving Threat Picture
 800% increase in cyber attacks from Russia immediately after invasion of the Ukraine. Massive disinformation campaigns as part of this.
 
 China is the largest global threat, holding 40 of the APT groups.
@@ -212,7 +230,7 @@ North Korea is also a player. They try to bypass sanctions through cyber crime.
 
 Increased in threats tied to Iran and Hezbollah.
 
-## Dynamics in This Ecosystem
+#### Dynamics in This Ecosystem
 Attacker investment and risk = low
 
 Defender investment and risk = high
@@ -244,8 +262,8 @@ Defender investment and risk = high
       * Authentication between micro-segments
     * Strong authentication mechanisms (MFA, biometrics)
 
-## Infrastructure
-### Scalability
+#### Infrastructure
+##### Scalability
 * Adaptive security
   * Cloud-native auto-scaling for DDoS mitigation
   * Adjust and refine network layout to adapt to an incident (without human intervention)
@@ -255,7 +273,7 @@ Defender investment and risk = high
 * Machine Learning
   * Anomaly detection system based on unsupervised learning algorithms
   * predictive analysis
-### Simplification
+##### Simplification
 * Security Simplification
   * IaC
   * Service mesh architecture
@@ -275,6 +293,10 @@ NATO uses AI primarily for network monitoring and some user monitoring.
 * Hans Nelson - Cyber Policy Advisor @ NATO
 * David Hoffman - Senior Lecturing Fellow @ Duke
 
+## TL;DR
+> Provided by ChatGPT
+
+## Notes
 Most of the talk had cool stuff but I did not take notes.
 
 Malware Information Sharing Platform (MISP) - NATO uses this and wants more people to use it.
@@ -284,7 +306,7 @@ Malware Information Sharing Platform (MISP) - NATO uses this and wants more peop
 
 Investing in training in understanding the tools, TTPs, intel, etc, to be able to take advantage of AI for defenders
 
-## Threat Landscape
+#### Threat Landscape
 AI is a double-edged sword. Defenders need to act as fast, if not faster, as the attackers.
 
 Breakout time - The time it takes from an initial entry for a threat actor to the time they move laterally.
@@ -314,7 +336,7 @@ The speed between known zero day and exploitation has increased with the use of 
 Adversaries are using AI to disrupt global elections. Used for misinformation campaigns, social engineering, deepfakes. 
 
 
-## CrowdStrike's AI-Enabled Defense
+#### CrowdStrike's AI-Enabled Defense
 * AI-Native Detection
   * ML-driven malware classification from the sensor to the cloud
   * Analyzes files and behavior in real time to stop threats faster
@@ -323,7 +345,7 @@ Adversaries are using AI to disrupt global elections. Used for misinformation ca
 * Automated Investigation with Charlotte AI
   * Write reports to reduce investigation fatigue
 
-## Emerging Trends
+#### Emerging Trends
 * AI improves recon capabilities
 * AI lowers the barrier for novice criminals
 
@@ -332,7 +354,7 @@ Adversaries are using AI to disrupt global elections. Used for misinformation ca
 * AI automates vuln discovery
 * AI-Enhanced ransomware for efficiency and personalized ransoms
 
-## Strategies to Stop the Breach
+#### Strategies to Stop the Breach
 * Invest in human expertise
 * Prioritize visibility and detection
 * Increase adversary cost, not yours
@@ -342,10 +364,11 @@ Adversaries are using AI to disrupt global elections. Used for misinformation ca
 # Keynote Talk: 
 * Bryan Palma - CEO @ Trellix
 
-### Tools Used
-* Tool - Description
+## TL;DR
+> Provided by ChatGPT
 
-## Generative AI Primer
+## Notes
+#### Generative AI Primer
 GenAI is more than just ChatGPT.
 * Text
 * Video
@@ -369,7 +392,7 @@ Shadow Syndicates - The convergence between the hacktivists, criminal gangs, and
 Cyber Titans - Fusion between a titan of industry and a cyber specialist
 * With the rise of "shadow syndicates", we must work with
 
-## Mind of the CISO (Study)
+#### Mind of the CISO (Study)
 * 79% say the time and effort to keep up with regulator change is not sustainable
 * 49% report to the board at least on a weekly bases (15% daily)
   * Concerning due to the fact that CISOs need to focus on defending the company
@@ -392,7 +415,11 @@ The future is complicated:
 * Dustin Pogue - Adjunct Professor @ Duke
 * Pia Capra - Director of OT @ Booz Allen Hamilton
 
-## What is OT?
+## TL;DR
+> Provided by ChatGPT
+
+## Notes
+#### What is OT?
 Operational Tecnology are the systems affecting a physical process.
 * Cyber-to-Kinetic
 * Uptime is Paramount
@@ -516,4 +543,16 @@ AI Concerns:
 * Spearphishing sophisticiation
   * Attachment nomenclature
 
+<!---
+
+# Title
+Presenters
+
+### Tools Used
+
+## TL;DR
+#### Subheading 1
+
+## Notes
+#### Subheading 1
 
