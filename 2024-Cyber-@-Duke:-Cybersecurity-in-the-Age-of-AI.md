@@ -160,6 +160,21 @@ When investigating a company after an incident, they look at what your policies 
 ## TL;DR
 > Provided by ChatGPT
 
+#### AI Implementation in the Organization
+- **Enhanced Output**: Leverage AI within existing tools for improved productivity.
+- **Workflow Automation**: Identify and automate safe, effective workflows using AI.
+- **In-house LLM Development**: Considerations include prompt injection, data leakage, and data integrity (avoiding poisoning).
+- **Privileged Access**: Limit model access to sensitive data during training and usage.
+- **Safe LLM Development**: Train developers in secure LLM design, similar to secure coding practices.
+
+#### Defensive AI Capabilities
+- **AI for Advanced Threat Detection**: Defensive AI is essential as adversarial AI improves attack sophistication.
+- **Automated Vulnerability Detection**: AI agents can identify misconfigurations or weaknesses.
+- **Honeywords**: Use AI to create realistic decoy credentials as a breach detection tactic.
+
+#### Generative Adversarial Networks (GANs)
+- **GANs in Security**: AI models train by attempting to deceive each other, improving detection and prevention capabilities.
+
 ## Notes
 
 #### Using AI In the Org
@@ -188,6 +203,19 @@ GAN - Generative model and discriminator that trains each other. Generator tries
 
 ## TL;DR
 > Provided by ChatGPT
+
+#### Practical AI Threats for Businesses
+- **Ransomware Impact**: Small to medium businesses are targeted in 98% of ransomware claims.
+- **Insurance and Compliance**: Insurers may reject claims if agreed-upon controls are not in place during underwriting.
+
+#### Key Threat Categories
+- **Current**: Phishing, social engineering (including deepfakes), extortion, and impersonations.
+- **Emerging**: AI-driven malware, automated target identification, expanded attack surface, data exfiltration, and analysis.
+- **Future**: Data manipulation, advanced vulnerability research, zero-day exploit generation, and end-to-end attack automation.
+
+#### Capital and Cybersecurity Investment
+- **IT Investment ROI**: Improved IT stack and security controls increase insurance appeal and ROI.
+- **Insurance Capacity**: Limited cyber insurance capital is expected to face higher demand in the coming decade.
 
 ## Notes
 #### Practical AI Threats
@@ -226,6 +254,35 @@ There is a finite amount of captial in the insurance industry. There is only a c
 
 ## TL;DR
 > Provided by ChatGPT
+
+#### NATO Overview
+- **75 Years, 32 Nations**: Protects members' freedom/security through political and military efforts.
+- **Cyber Domain**: Integrated as a core defense area alongside land, air, sea, and space.
+
+#### Evolving Global Cyber Threats
+- **Russia**: 800% cyberattack increase post-Ukraine invasion; disinformation tactics.
+- **China**: Largest threat, with 40 known APT groups.
+- **North Korea**: Cybercrime as a sanctions workaround.
+- **Iran & Hezbollah**: Rising threat profile in cyber activities.
+
+#### Strategic Cyber Defense Approaches
+1. **Damage Attacker**: Options include offensive cyber operations, public attribution, and sanctions.
+2. **Deny Benefits to Attacker**:
+   - **Risk Awareness**: Protect critical assets ("crown jewels").
+   - **Environment Knowledge**: Automated asset and patch management.
+   - **Advanced Detection**: AI-powered anomaly detection and incident analysis.
+   - **Infrastructure Resilience**: Data tagging, immutable backups, tamper-evident logs, quantum-resistant encryption.
+   - **Zero Trust**: Emphasize micro-segmentation and multi-factor authentication.
+
+#### Infrastructure and Scalability
+- **Adaptive Security**: Cloud-native scaling for DDoS, real-time network layout adjustments.
+- **Integrated Threat Intel**: SOAR, real-time threat data.
+- **Machine Learning**: Anomaly detection, predictive analysis.
+- **Security Simplification**: IaC, service mesh, and cloud security posture management.
+- **User-Centric Security**: Contextual access policies, PET (e.g., differential privacy, homomorphic encryption).
+
+#### NATO’s AI Use Case
+- **AI in Monitoring**: Deployed mainly for network and user activity monitoring.
 
 ## Notes
 
@@ -316,6 +373,41 @@ NATO uses AI primarily for network monitoring and some user monitoring.
 ## TL;DR
 > Provided by ChatGPT
 
+#### Malware Information Sharing
+- **MISP**: NATO promotes the use of the Malware Information Sharing Platform for enhanced collaboration.
+
+#### Threat Landscape Overview
+- **Speed of Attacks**: Defenders must act faster than attackers; CrowdStrike's average breakout time is now 62 minutes, down from 150 minutes three years ago.
+- **Rapid Exploitation**: Fastest breakout recorded at 2 minutes and 7 seconds; most security teams cannot respond in under 2 minutes.
+
+#### Prolific Threat Actors
+1. **Famous Chollima**: Utilizes AI for insider behavior analysis, exploiting remote hiring processes for infiltration.
+2. **Scattered Spider**: Employs non-standard tactics and LLM-generated scripts to bypass MFA and execute phishing.
+3. **Punk Spider**: Specific tactics not detailed.
+4. **Static Kitten**: Specific tactics not detailed.
+
+- **AI's Role**: Faster exploitation of zero-day vulnerabilities; adversaries leverage AI for election disruption through misinformation and deepfakes.
+
+#### CrowdStrike’s AI-Enabled Defense
+- **AI-Native Detection**: Real-time, ML-driven malware classification for swift threat response.
+- **AI-Powered Vulnerability Management**: ExPRT.AI prioritizes vulnerabilities by risk level.
+- **Automated Investigations**: Charlotte AI generates reports to reduce workload and investigation fatigue.
+
+#### Emerging Trends in Cyber Threats
+- **Enhanced Recon**: AI improves reconnaissance for attackers.
+- **Novice Criminal Accessibility**: AI lowers barriers to entry for cybercrime.
+- **AI-Powered Malware**: Evasion tactics evolve to avoid detection.
+- **Improved Deepfakes**: Quality of deepfakes continues to advance.
+- **Automated Vulnerability Discovery**: AI accelerates vulnerability identification.
+- **AI-Enhanced Ransomware**: Increased efficiency and personalization in ransom demands.
+
+#### Recommended Defense Strategies
+- **Invest in Human Expertise**: Focus on training and skill development.
+- **Enhance Visibility and Detection**: Strengthen monitoring and alert systems.
+- **Increase Adversary Costs**: Make cyber attacks less appealing.
+- **Automate Responses**: Leverage automation to keep pace with threats.
+- **Achieve Comprehensive Control**: Strive for full oversight of security operations.
+
 ## Notes
 Most of the talk had cool stuff but I did not take notes.
 
@@ -387,6 +479,34 @@ Adversaries are using AI to disrupt global elections. Used for misinformation ca
 ## TL;DR
 > Provided by ChatGPT
 
+#### Generative AI Overview
+- **Beyond ChatGPT**: Encompasses text, video, sound, design, flows, and conversational outputs.
+  
+#### LLM Attack Vectors
+- **Key Risks**:
+  - Hallucinations
+  - Sensitive data leakage
+  - Data poisoning
+  - Phishing
+  - Dark LLMs (e.g., XXXGPT, DarkBARD AI)
+  - Deepfakes
+
+#### CISO Insights
+- **Sustainability Issues**: 79% find keeping up with regulatory changes unsustainable.
+- **Board Reporting**: 49% report to the board weekly (15% daily), impacting focus on defense.
+- **CISO Future Uncertainty**: 49% doubt the future of the CISO role amid expanding responsibilities.
+- **AI Optimism**: 91% are excited about AI's potential benefits.
+
+#### AI Initiatives in the SOC (Trellix Wise)
+1. **No Alert Left Behind**: Comprehensive alert management.
+2. **Automated SOC Workflows**: Streamlined investigation and response processes.
+3. **Analyst Efficiency**: Aiming for 5x improvement.
+4. **MTTD/MTTR Reduction**: Targeting a 50% decrease in mean time to detect and respond.
+
+#### Future Challenges
+1. **Outer Space Security**: Need for preparedness in securing outer space.
+2. **Machine Conflict**: Potential for GenAI to outsmart humans, leading to "good guy machine" vs. "bad guy machine" scenarios.
+
 ## Notes
 #### Generative AI Primer
 GenAI is more than just ChatGPT.
@@ -438,6 +558,31 @@ The future is complicated:
 ## TL;DR
 > Provided by ChatGPT
 
+#### OT Definition
+- **Operational Technology (OT)**: Systems affecting physical processes, focusing on cyber-to-kinetic impacts.
+
+#### Key Characteristics
+- **Uptime is Paramount**: Reliability is critical.
+- **Legacy Equipment**: Many systems are outdated and insecure.
+- **Data-Driven Connectivity**: Increasing reliance on data for decision-making.
+- **Regulatory Compliance**: Must adhere to Good Practice standards.
+
+#### Common Applications
+- **Industries**: Oil & gas, electric power, manufacturing, water utilities, commercial facilities, and defense.
+
+#### IT vs. OT Dynamics
+- **Conflict**: IT focuses on data, while OT systems are designed for process control.
+- **Static Nature**: OT systems excel in anomaly detection but require careful change management.
+
+#### AI in OT
+- **Challenges**: Training AI is complex due to human involvement.
+
+#### Examples of AI Use
+- **Pepsi Co.**: AI for quality control in Cheetos.
+- **Auto Manufacturing**: AI vision ensures precision in stamping.
+- **LLMs for Troubleshooting**: AI assists in troubleshooting OT systems.
+
+
 ## Notes
 #### What is OT?
 Operational Tecnology are the systems affecting a physical process.
@@ -473,6 +618,24 @@ LLMs could read a manual and become an expert to help troubleshoot.
 
 ## TL;DR
 > Provided by ChatGPT
+
+#### TPRM Definition
+- **Third-Party Risk Management (TPRM)**: The process of identifying, assessing, and mitigating risks associated with vendors, customers, and the supply chain.
+
+#### Key Challenges
+- **Vendor Proliferation**: Increasing number of vendors leads to information overload and a rise in the volume of questions directed at them.
+  
+#### AI in TPRM
+- **Information Processing**: AI can transform overwhelming data into actionable insights for decision-making.
+- **Efficiency Improvement**: AI tools can reduce vendor analysis times and help interpret responses, especially in cases of misleading information.
+- **Real-Time Monitoring**: Use AI for continuous oversight of vendor vulnerabilities and breaches.
+
+#### Considerations
+- **AI Usage**: Assess whether your organization utilizes AI tooling for TPRM (e.g., LLMs querying vendor data).
+- **Vendor Responses**: Consider if vendors will employ AI to answer questions effectively.
+
+#### Approach
+- **Attend, Assess, Act**: A structured framework for managing third-party risks.
 
 ## Notes
 
@@ -514,6 +677,22 @@ When developing AI models, look at the possible risks around harm that could be 
 ## TL;DR
 > Provided by ChatGPT
 
+#### Key Points
+- **Purpose of AI**: Focus on solving specific problems rather than using AI for its own sake.
+  
+#### Internal Use Cases
+- **Efficiency**: AI can enhance the response speed of higher-level engineers by providing proof of concept tools.
+  
+#### External Use Cases
+- **Data Analysis**: AI can perform predictive analysis on sensitive data to identify potential financial issues among users or clients.
+
+#### Threat Detection
+- **Anomaly Detection**: Use AI for detecting threats, but ensure models are continuously retrained to avoid false negatives and positives.
+- **SecOps Transformation**: AI changes SecOps by enhancing threat detection and vulnerability identification, requiring ongoing model training and validation.
+
+#### Deepfake Detection
+- **Need for Solutions**: Explore AI’s potential for developing methods to detect deepfakes effectively.
+
 ## Notes
 Lots of great reports & research available at proofpoint for viewing.
 
@@ -540,6 +719,31 @@ Deepfakes need to be detectable some way, maybe AI can be used for this.
 
 ## TL;DR
 > Provided by ChatGPT
+
+#### Key Cyber Threats for 2024
+- **Business Email Compromise (BEC)**
+- **SIM Swapping**
+- **Ransomware**
+- **Third-Party Exposure (Supply Chain)**
+- **Virtual Currency Theft/Scams**
+- **Advanced Persistent Threats (APTs)**
+- **Artificial Intelligence (AI) Threats**
+- **Poor Cyber Hygiene**
+
+#### Cyber Strategy
+- **Risk and Consequence**: Imposing risks on cyber adversaries to deter attacks.
+
+#### Reporting
+- **IC3**: Report cyber incidents to the Internet Crime Complaint Center (IC3).
+
+#### Insider Threats
+- **Access Limitation**: Restrict access to sensitive information to mitigate risks.
+
+#### AI Concerns
+- **Bias**: Potential bias in recognition and predictive analysis algorithms.
+- **Data Privacy**: Risks of model manipulation and fake media creation.
+- **Law Enforcement Impact**: AI-generated media can waste law enforcement resources.
+- **Malware Enhancement**: AI can improve malware effectiveness and spearphishing tactics, including sophisticated attachment naming.
 
 ## Notes
 
