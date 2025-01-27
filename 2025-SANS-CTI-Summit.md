@@ -65,5 +65,36 @@ Alert workflow
 ![image](https://github.com/user-attachments/assets/93492332-a8ca-4933-ac98-e06885d0302a)
 
 
+# Building the CTI Brand 
+Ryan Miller & Matt Brady - Target
 
+A brand is the experience and reputation you cultivate both internally and externally. Also includes communication between teams. Establishes **trust**. 
+
+
+Defining the Brand
+* Mission (Priorities)
+  * Define a mission to provide a clear goal for the CTI team
+* Deliverables
+  * Stakeholder requirements?
+  * Creating intel that is productive
+
+Core Elements
+* Reliability
+  * Generating good data
+* Consistency
+  * Repeatability through defined processes
+* Scalability
+  * Automation
+* Proactivity
+  * Ability to respond and anticipate
+  * Threat profiles
+
+Relationships
+* How you handle partnerships with internal/external stakeholders
+
+Creating Value
+* How we ensure the stakeholders see relevance of CTI
+
+Delivering on Expectations
+* Showing the stakeholders 
 
