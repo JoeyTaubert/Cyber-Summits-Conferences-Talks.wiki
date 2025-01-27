@@ -51,3 +51,17 @@ When it comes to ESXi ransomware, they usually want to shut down the virtual mac
 
 ![image](https://github.com/user-attachments/assets/395538ac-721c-4e18-a818-bf92160d5b97)
 
+# The Pyramid of Pain and IOCs
+Eli Woodward
+
+![image](https://github.com/user-attachments/assets/fbe399f2-7579-43d7-9f2a-f0cbca63ccff)
+
+>💡 Created by David J. Bianco
+
+Alert workflow
+
+![image](https://github.com/user-attachments/assets/94b847ae-9762-424b-abb5-f411d76451dc)
+
+
+
+
