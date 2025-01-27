@@ -92,6 +92,9 @@ Core Elements
 Relationships
 * How you handle partnerships with internal/external stakeholders
 
+![image](https://github.com/user-attachments/assets/bcbc848c-b503-491e-9ad4-065169755b20)
+
+
 Creating Value
 * How we ensure the stakeholders see relevance of CTI
 
