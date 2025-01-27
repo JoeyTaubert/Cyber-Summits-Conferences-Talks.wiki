@@ -100,7 +100,17 @@ Creating Value
 * Identify audience
 * Define problems to solve
 * Use a built-in feedback loop to increase value in the future
+* Able to explain in simple terms
 
 Delivering on Expectations
-* Showing the stakeholders 
+* Feedback loops
+* Metrics & Reporting
+  * Metrics like how analysts reduced risk across the org, not just showing what analysts did
+  * Collection (what intel are we collection)
+  * Detection (how much of that intel is actionable)
+  * Volume & Trends
+  * Highlight gaps
+  * Team objectives
+* Continuous improvement
+
 
