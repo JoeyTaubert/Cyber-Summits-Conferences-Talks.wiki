@@ -62,6 +62,8 @@ Alert workflow
 
 ![image](https://github.com/user-attachments/assets/94b847ae-9762-424b-abb5-f411d76451dc)
 
+![image](https://github.com/user-attachments/assets/93492332-a8ca-4933-ac98-e06885d0302a)
+
 
 
 
