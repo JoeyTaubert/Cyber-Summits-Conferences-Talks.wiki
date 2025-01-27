@@ -97,6 +97,9 @@ Relationships
 
 Creating Value
 * How we ensure the stakeholders see relevance of CTI
+* Identify audience
+* Define problems to solve
+* Use a built-in feedback loop to increase value in the future
 
 Delivering on Expectations
 * Showing the stakeholders 
