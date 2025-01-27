@@ -1,10 +1,53 @@
-# Day 1 
-Attended the New2CTI track
-
 # Ransomware Syndicates: Cartels or Twisted Tech Unicorns?
 Dr. Ferhat Dikbiyik
 
 ![image](https://github.com/user-attachments/assets/d04555aa-0d46-487e-b1ae-cec8e83dffa0)
 
 Ransomware groups do market analysis on their victims in order to demand the maximum possible ransom. They also may justify their actions as "security services" for the affected organization.
+
+Most ransomware groups we see today did not exist one year ago. New groups can rise to #1 (by most published victims) in just a few months.
+
+Ransomware affiliates also transition between groups frequently. 
+
+Attack on Change Healthcare changed the dynamics of the ransomware business. 8% of ransomware victims are in healthcare and this number is increasing.
+
+![image](https://github.com/user-attachments/assets/a5d72779-ed1b-4716-ba12-395f34f44c17)
+
+Top attack vectors:
+1. Exploiting Vulnerabilities (think MOVEit)
+2. Phishing & Social Engineering (close to #1)
+3. Credential Stuffing
+4. Open RDP/SMB/VPN Connections
+
+![image](https://github.com/user-attachments/assets/840789b8-5611-4301-8a81-da679c42471d)
+
+* Need to be proactive
+* Focus on making yourself less of a target
+* Use a good backup strategy
+
+# Dissecting the Cicada: In the shadow of the Black Cat
+Nicklas Keijser
+
+Mattias Wahlen
+
+Attack path of Cicada3301 ransomware
+
+![image](https://github.com/user-attachments/assets/e3558201-4444-4328-897c-e9c21a1b041f)
+
+IoCs:
+* 91.92.249.203 - Initial compromise IP
+* 109.107.173.60 - C2
+
+Reverse Engineering the ransomware
+* Used DIE (Detect It Easy) for static analysis
+
+>💡 Note on Rust malware: Rust binaries can be easily compiled to work on different CPU architectures
+
+When they run the ransomware, it requires a key. They also use strange extensions, but the same binary will use the same extension.
+
+When it comes to ESXi ransomware, they usually want to shut down the virtual machines so that they can erase the snapshots. BlackCat and Cicada3301 use similar techniques to achieve this:
+
+![image](https://github.com/user-attachments/assets/9099bffa-1cc1-4649-b889-88b576af6c8f)
+
+![image](https://github.com/user-attachments/assets/395538ac-721c-4e18-a818-bf92160d5b97)
 
