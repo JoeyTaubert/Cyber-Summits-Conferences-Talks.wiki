@@ -161,3 +161,33 @@ How to build competence:
 * Take time to improve a skill
 * Shift from failure to setback, and setback to next time
 * Own and share how you're feeling
+
+
+## What a Cluster
+Jono Davis
+
+Attribution challenges
+* Attribution is hard
+  * Too many threat actor names
+  * Open source is a great resource
+  * We don't talk to each other enough (soiled intel)
+  * Overclustering leads to inaccuracies and slowdowns
+
+![image](https://github.com/user-attachments/assets/f92ed14f-1d14-4192-9457-cd4f35fa8586)
+
+![image](https://github.com/user-attachments/assets/0d3eb423-8084-493c-9a13-67de819c266a)
+>💡 Due to resemblances in code, Jono says it is very likely the same threat actor. I would argue we can't assume this, as attackers may just be sharing tools, or purchasing tools from the same source.
+
+![image](https://github.com/user-attachments/assets/17608c82-812a-4141-b64f-d7bc5391b9ba)
+>💡 We have all sorts of names for similar combinations of TTPs, suggesting they are either all related in some way, or could be the same actor
+
+Attribution Assessment Process
+
+![image](https://github.com/user-attachments/assets/4e20c25a-d4c0-4b9d-8465-d3e2351b73af)
+
+
+Case in point
+
+Unraveling the clusters
+
+Overcoming these challenges
