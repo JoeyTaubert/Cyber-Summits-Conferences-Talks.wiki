@@ -1,4 +1,5 @@
-# Ransomware Syndicates: Cartels or Twisted Tech Unicorns?
+# Day 1: New2CTI
+## Ransomware Syndicates: Cartels or Twisted Tech Unicorns?
 Dr. Ferhat Dikbiyik
 
 ![image](https://github.com/user-attachments/assets/d04555aa-0d46-487e-b1ae-cec8e83dffa0)
@@ -25,7 +26,7 @@ Top attack vectors:
 * Focus on making yourself less of a target
 * Use a good backup strategy
 
-# Dissecting the Cicada: In the shadow of the Black Cat
+## Dissecting the Cicada: In the shadow of the Black Cat
 Nicklas Keijser
 
 Mattias Wahlen
@@ -51,7 +52,7 @@ When it comes to ESXi ransomware, they usually want to shut down the virtual mac
 
 ![image](https://github.com/user-attachments/assets/395538ac-721c-4e18-a818-bf92160d5b97)
 
-# The Pyramid of Pain and IOCs
+## The Pyramid of Pain and IoCs
 Eli Woodward
 
 ![image](https://github.com/user-attachments/assets/fbe399f2-7579-43d7-9f2a-f0cbca63ccff)
@@ -65,7 +66,7 @@ Alert workflow
 ![image](https://github.com/user-attachments/assets/93492332-a8ca-4933-ac98-e06885d0302a)
 
 
-# Building the CTI Brand 
+## Building the CTI Brand 
 Ryan Miller & Matt Brady - Target
 
 A brand is the experience and reputation you cultivate both internally and externally. Also includes communication between teams. Establishes **trust**. 
@@ -113,4 +114,6 @@ Delivering on Expectations
   * Team objectives
 * Continuous improvement
 
+# Day 2: CTI Summit
 
+##
