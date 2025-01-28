@@ -204,4 +204,85 @@ Made up of nodes & leaves that visualize relationships.
 
 ![image](https://github.com/user-attachments/assets/cafdd79e-6060-4d69-8e5d-caac4f8bcf24)
 
+Useful to model out different scenarios, also can be used in communication to stakeholders.
 
+# Leveraging Human Tactics in Forensic Investigations
+* Eliska Puckova
+* Julien Mascaro
+
+HUMINT - Human Intelligence
+* Gathering info from human interactions
+  * Relies on trust and interpersonal skills
+
+CyberHUMINT 
+* HUMINT adapted to the online realm
+* Active engagement with online sources
+* Relies on trust and OPSEC
+* Leverages online anonymity
+
+Can use CyberHUMINT to lower the guards of attackers and infiltrate their infrastructure (gain access to their communication channels).
+
+CyberHUMINT is a strategic advantage when used to obtain privileged information and fill in intelligence gaps.
+* Anticipate threats
+* Enhance incident response
+  * Deepens understanding of adversary
+* Counter adversary activity
+
+CyberHUMINT operations need to align with laws in your country. (Legal Considerations when Gathering Online Cyber Threat Intelligence and Purchasing Data from Illicit Sources - US DOJ)
+
+Risks that must be addressed before HUMINT operation:
+* Operational
+* Legal
+* Ethical
+* Reputational
+
+OPS Framework
+1. Determine Your Needs
+* Understand relevant of your operation and define objectives
+2. Draft Framework Documents
+* Determine necessary documents to frame your operation
+3. Discuss With Stakeholders
+* Gain necessary approvals
+4. Develop Operation Infrastructure
+* Set up non-attributable infrastructure and tools
+5. Craft Your Operation
+
+OPS Documents:
+
+![image](https://github.com/user-attachments/assets/20d173ef-5eb4-4681-abab-f6ae30d64db0)
+
+
+Sock Puppets - Believable online personas used to engage with your target
+>💡 Make sure this persona has a consistent backstory. It may need a presence across multiple platforms and a history of posting, commenting, etc.
+
+Targeting a specific culture means learning about the culture, language, slang, trends, etc. 
+
+Keep track/document the creation process and activity of your sock puppets.
+
+Example sock puppet:
+
+![image](https://github.com/user-attachments/assets/e6a61ddc-ca2f-4d95-ae73-d8944e5fcc39)
+
+![image](https://github.com/user-attachments/assets/1e61fe51-d1c9-4a23-8fd1-695af17090d4)
+
+![image](https://github.com/user-attachments/assets/39b33304-59f8-4a5d-af4a-b402a447fcd0)
+
+MICE Framework - Why someone would be willing to do something they wouldn't normally want to do:
+* M - Money
+* I - Ideology
+* C - Compromission
+* E - Ego
+>💡 Or they may just do it for fun, as they get enjoyment out of playing both sides
+
+Building Rapport:
+
+![image](https://github.com/user-attachments/assets/78feab1e-aae1-4736-a00b-aa076e0dfa8a)
+
+
+Exit Strategies:
+* Soft Scenario - You got the info you need so it is time to end the relationship without being suspicious
+* Hard Scenario - In case it goes bad, erase all tracks and disappear
+
+Hard Scenario (Crisis Checklist)
+
+![image](https://github.com/user-attachments/assets/451f3381-f638-4721-b42c-0a3fb48dfd47)
