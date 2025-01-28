@@ -185,3 +185,10 @@ Attribution Assessment Process
 
 ![image](https://github.com/user-attachments/assets/4e20c25a-d4c0-4b9d-8465-d3e2351b73af)
 
+## Startup Mindset for CTI
+
+MVP - Minimum Viable Product
+>💡 Instead of writing a report draft, self reviewing multiple times, sending to multiple other organization members for review, then getting your final draft, develop the MVP draft and send around/group review. MVP saves time otherwise spent on perfecting something that will be changed in the next iteration anyway. 
+
+![image](https://github.com/user-attachments/assets/eceedf64-95b7-40c6-89c0-aa41df4cb009)
+
