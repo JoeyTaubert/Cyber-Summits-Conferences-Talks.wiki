@@ -142,5 +142,22 @@ Competence
 * And getting feedback that validates your proficiency
 * Competence = CONFIDENCE
 
+How to build autonomy:
+* Identify and set a boundary for a day
+* Choose emotional transparency with a confidante
+* Take an hour to develop a skill you're excited to develop
+* Separate your work and living space more
+* Slow down for 5 minutes during a rush
 
+How to build belonging:
+* Deepen a connection with one person you're already connected to
+* Get to know them before you need them
+* Ask for someone's perspective/be curious 
+* Share a success and lesson learned
 
+How to build competence:
+* Appreciate the early victories (success happens along the way)
+* Ask for support
+* Take time to improve a skill
+* Shift from failure to setback, and setback to next time
+* Own and share how you're feeling
