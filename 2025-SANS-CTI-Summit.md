@@ -116,4 +116,31 @@ Delivering on Expectations
 
 # Day 2: CTI Summit
 
-##
+## Your Mental Health and Wellbeing: Combating the Adversaries of Stress and Burnout in Cybersecurity
+Dr. Daniel Shore
+
+Theory of Intrinsic Motivation
+* Autonomy
+* Belonging
+* Competence
+
+Intrinsic motivation leads you to WANT to work MORE
+
+![image](https://github.com/user-attachments/assets/d287f0db-d4c4-4533-9476-682e3963453d)
+
+Autonomy
+* Control over your actions and choices
+* Sense of ownership
+
+Belonging
+* A sense of connection
+* Feeling valued and supported by others
+
+Competence
+* Feeling proficient and effective at what you do
+  * You may not feel proficient at EVERYTHING you do
+* And getting feedback that validates your proficiency
+* Competence = CONFIDENCE
+
+
+
