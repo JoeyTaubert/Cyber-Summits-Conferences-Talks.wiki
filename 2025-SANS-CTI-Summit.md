@@ -192,3 +192,16 @@ MVP - Minimum Viable Product
 
 ![image](https://github.com/user-attachments/assets/eceedf64-95b7-40c6-89c0-aa41df4cb009)
 
+## Attack Trees
+* Gert-Jan Bruggink
+* Sherman Chu
+
+Attack trees visualize attack scenarios and help us make informed decisions.
+
+Made up of nodes & leaves that visualize relationships.
+
+![image](https://github.com/user-attachments/assets/4ce968dd-9216-4d73-a700-a0459946634c)
+
+![image](https://github.com/user-attachments/assets/cafdd79e-6060-4d69-8e5d-caac4f8bcf24)
+
+
