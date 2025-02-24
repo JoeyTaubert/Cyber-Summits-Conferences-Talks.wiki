@@ -21,3 +21,40 @@ Steven Harris - Certified SANS Instructor
 
 * Security certificates are really useful for attribution
 * The SSL certificate logs ([crt.sh](https://crt.sh)) also expose parts of an org's infrastructure that we may not otherwise know about (mapping subdomains)
+* Seemingly unrelated subdomains can share IP addresses, showing that they are related
+  * Also can see the employees for a company on LinkedIn and identify any overlap suggesting that two companies are related
+
+SNI (Server Name Indication)
+
+
+# Processing Data Gathered From OSINT
+Matt Gorman / Prae, LLC
+
+![image](https://github.com/user-attachments/assets/bcf3db0b-a18b-4962-b7ee-e5a9ce3f2c0c)
+
+![image](https://github.com/user-attachments/assets/2e08ed6c-06d1-467f-ac70-71130dcbbec2)
+
+![image](https://github.com/user-attachments/assets/97744291-1eb8-49d7-a308-e3c59c5914e0)
+
+The main point is that data science tools can also be used for processing data gained from OSINT. 
+
+# Back to Basics
+David Wells / ShadowDragon
+
+Two types of OSINT investigations:
+* Entity Enumeration
+  * Generally immediate feedback
+  * Workflows are repeatable
+* Monitoring
+  * Requires waiting for the target to generate activity
+  * Sometimes similar workflows
+
+![image](https://github.com/user-attachments/assets/68cf1c3c-3993-4227-b5e6-07a075991775)
+
+![image](https://github.com/user-attachments/assets/a0d28d6c-7543-4fe8-a7b9-6fcecd505a21)
+
+![image](https://github.com/user-attachments/assets/8d6f80ba-c03e-4b81-bdff-ab4de329be7b)
+
+
+
+
