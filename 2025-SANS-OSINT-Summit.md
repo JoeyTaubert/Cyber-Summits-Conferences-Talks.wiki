@@ -20,4 +20,4 @@ Steven Harris - Certified SANS Instructor
 
 
 * Security certificates are really useful for attribution
-* The SSL certificate logs ([crt.sh](crt.sh)) also expose parts of an org's infrastructure that we may not otherwise know about (mapping subdomains)
+* The SSL certificate logs ([crt.sh](https://crt.sh)) also expose parts of an org's infrastructure that we may not otherwise know about (mapping subdomains)
