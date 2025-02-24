@@ -55,6 +55,7 @@ Two types of OSINT investigations:
 
 ![image](https://github.com/user-attachments/assets/8d6f80ba-c03e-4b81-bdff-ab4de329be7b)
 
+![image](https://github.com/user-attachments/assets/2415da4b-b42f-47ae-81ed-a5e800e767d0)
 
 
 
