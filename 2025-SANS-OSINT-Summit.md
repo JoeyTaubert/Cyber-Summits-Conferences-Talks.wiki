@@ -58,4 +58,12 @@ Two types of OSINT investigations:
 ![image](https://github.com/user-attachments/assets/2415da4b-b42f-47ae-81ed-a5e800e767d0)
 
 
+# Shadow Hunting
+
+Across several breaches, linking together data points to find commonalities between records. Using entity graphs works well for this. (Think M365 incident graphs)
+
+Cookies files are challenging because of their Mozilla format, its like a blob of data with Epoch timestamps.
+
+![image](https://github.com/user-attachments/assets/2298f19e-af26-4c3a-810f-c4a24bcd82c6)
+
 
